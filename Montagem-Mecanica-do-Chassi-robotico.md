@@ -1,5 +1,3 @@
 # chassi robótico 2WD
 iniciar montando na base do chassi as caixas de redução as rodas e a roda caster
-
-
-<img width="8064" height="6048" alt="IMG_1582 (1)" src="https://github.com/user-attachments/assets/97e1168f-6024-452a-85f6-68990c05086c" />
+<img width="512" height="384" alt="IMG_1582 (2)" src="https://github.com/user-attachments/assets/f9580577-a217-4c81-91b7-2e15ab77e306" />
