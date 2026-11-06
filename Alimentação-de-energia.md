@@ -1,0 +1,2 @@
+<img width="1920" height="848" alt="Incredible Esboo-Amur (1)" src="https://github.com/user-attachments/assets/4d752c35-0e07-4718-8a51-ece2b7433053" />
+Atençã este robô pode ser alimentado com tensão entre 7.2V a 9V.
