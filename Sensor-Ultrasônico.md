@@ -1,2 +1,2 @@
 # robô NAV 
-<img width="600" height="265" alt="Robô Walee  amp;lt;3 (2)" src="https://github.com/user-attachments/assets/af1c9889-37b0-4d8f-afd3-37f9cbd1b1fc" />
+<img width="700" height="309" alt="Robô Walee  amp;lt;3 (4)" src="https://github.com/user-attachments/assets/6a2ba8a6-441d-43db-aae2-1b35d24b43a8" />
