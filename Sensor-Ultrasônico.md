@@ -4,13 +4,12 @@ O sensor ultrassônico HC-SR04 mede distâncias usando ondas sonoras de alta fre
 
 <img width="700" height="309" alt="Robô Walee  amp;lt;3 (4)" src="https://github.com/user-attachments/assets/6a2ba8a6-441d-43db-aae2-1b35d24b43a8" />
 
-
 Os 4 pinos do sensor
 
 O módulo possui duas "cápsulas" cilíndricas na frente (uma transmite o som e a outra recebe) e quatro pinos de conexão na parte de baixo.
 • VCC. É o pino de alimentação positiva do sensor, que deve ser ligado em uma fonte de 5V.
 • GND. É o pino de aterramento (negativo), que fecha o circuito elétrico com a placa controladora.
-• Trig (Trigger / Gatilho). É o pino que recebe o comando do microcontrolador (como um Arduino) para disparar o pulso sonoro.
+• Trig (Trigger / Gatilho). É o pino que recebe o comando do microcontrolador (como um [Arduino](https://www.google.com/goto?url=CAESUgHEIkXXTqjYlTmxIoscq1Wzk1ErLwJdp5l38V0WMcKgMNSXQovSkoLqeM-EPwU0sXdRUmpCppOx54B6HXlT6QehOQceAbW8EAfbbUZlhgm1xhM)) para disparar o pulso sonoro.
 • Echo (Eco). É o pino que envia um sinal de volta para o microcontrolador assim que o som retorna ao sensor.
 
 O passo a passo do funcionamento
